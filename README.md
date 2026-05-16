@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📷 QR Code Scanner
+# QR Code Scanner
 
 **A real-time QR Code Scanner built with Python, OpenCV, and Pyzbar**
 
@@ -19,14 +19,14 @@ QR Code Scanner is a lightweight Python application that lets you scan QR codes 
 
 ---
 
-## ✨ Features
+##  Features
 
 | Feature | Description |
 |---|---|
-| 📸 **Webcam Scanning** | Live QR code detection via webcam feed |
-| 🖼️ **Image File Scanning** | Scan QR codes from `.png`, `.jpg`, and other image formats |
-| 🌐 **Auto-open URLs** | Instantly open detected URLs in your default browser |
-| 📋 **Clipboard Copy** | Copy detected content directly to clipboard |
+|  **Webcam Scanning** | Live QR code detection via webcam feed |
+|  **Image File Scanning** | Scan QR codes from `.png`, `.jpg`, and other image formats |
+|  **Auto-open URLs** | Instantly open detected URLs in your default browser |
+|  **Clipboard Copy** | Copy detected content directly to clipboard |
 
 ---
 
@@ -70,25 +70,34 @@ python --version
 
 ---
 
-## ▶️ Usage
+##  Usage
 
-### Scan via Webcam
+### Interactive menu (default)
 
 ```bash
 python qr_scanner.py
 ```
 
-Point your webcam at any QR code. Press **`Q`** to quit.
+Presents a menu with two options:
+1. **Webcam** — live scanning, press `Q` to quit
+2. **Browse image** — opens a native file picker (JPG, JPEG, PNG, BMP, WebP, TIFF)
 
-### Scan from an Image File
+### CLI flags (skip the menu)
 
 ```bash
-python qr_scanner.py --image path/to/image.png
+# Webcam directly
+python qr_scanner.py --webcam
+
+# Pass an image path directly — no file picker
+python qr_scanner.py --image path/to/qr.png
+
+# Custom webcam index and cooldown
+python qr_scanner.py --webcam --camera 1 --cooldown 5
 ```
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 qr-code-scanner/
@@ -100,7 +109,7 @@ qr-code-scanner/
 
 ---
 
-## 📦 Dependencies
+## Dependencies
 
 ```
 opencv-python
@@ -110,7 +119,7 @@ pyperclip
 
 ---
 
-##  Troubleshooting
+## Troubleshooting
 
 **Webcam not detected?**
 Make sure no other application is using the camera and that your webcam drivers are up to date.
@@ -126,7 +135,7 @@ sudo apt-get install xclip
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Feel free to open an issue or submit a pull request.
 
@@ -138,7 +147,7 @@ Contributions are welcome! Feel free to open an issue or submit a pull request.
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the [MIT License](LICENSE).
 
